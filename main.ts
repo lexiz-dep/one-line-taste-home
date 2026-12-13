@@ -2,7 +2,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Mom's chicken soup: squeeze the lemon in off the heat and drop the rind in the pot — that's the exact taste of being called in from the rain.";
+  "Grandma's rendang: toast the coconut until it smells like a warning, then stir like you're apologizing to it.";
 
 mkdirSync("output", { recursive: true });
 writeFileSync("output/entry.txt", line + "\n", "utf8");
